@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hubdar Watch | Premium Timepieces</title>
+    <meta name="description"
+        content="Discover the ultimate collection of premium watches. High-end design, luxury quality, and timeless elegance.">
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap"
+        rel="stylesheet">
+
+    <!-- AOS Library for animations -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header / Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-text">HUBDAR</span>
+                <span class="logo-sub">WATCH COLLECTION</span>
+            </div>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#collection">Collection</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <button class="cart-btn"><i class="fas fa-shopping-bag"></i><span class="cart-count">0</span></button>
+                <div class="menu-toggle" id="mobile-menu">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content" data-aos="fade-up" data-aos-duration="1500">
+            <span class="hero-subtitle">NEW ARRIVALS 2026</span>
+            <h1 class="hero-title">Elegance In <br>Every <span>Second</span></h1>
+            <p class="hero-description">Experience the pinnacle of luxury with our curated collection of master-crafted
+                timepieces.</p>
+            <div class="hero-btns">
+                <a href="#collection" class="btn btn-primary">Shop Collection</a>
+                <a href="#about" class="btn btn-secondary">Learn More</a>
+            </div>
+        </div>
+        <div class="hero-image" data-aos="fade-left" data-aos-duration="1500">
+            <div class="image-glow"></div>
+            <img src="photos/watch1.jpeg" alt="Premium Watch 1" class="floating" loading="lazy" decoding="async">
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <div class="feature-item" data-aos="fade-up" data-aos-delay="100">
+                <i class="fas fa-shipping-fast"></i>
+                <h3>Fast Delivery</h3>
+                <p>Safe and swift delivery to your doorstep.</p>
+            </div>
+            <div class="feature-item" data-aos="fade-up" data-aos-delay="200">
+                <i class="fas fa-shield-alt"></i>
+                <h3>Quality Assurance</h3>
+                <p>100% genuine premium timepieces.</p>
+            </div>
+            <div class="feature-item" data-aos="fade-up" data-aos-delay="300">
+                <i class="fas fa-headset"></i>
+                <h3>24/7 Support</h3>
+                <p>Always here to help with your inquiries.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-wrapper">
+                <div class="about-image" data-aos="fade-right">
+                    <img src="photos/watch4.jpeg" alt="Craftsmanship" loading="lazy" decoding="async">
+                    <div class="experience-badge">
+                        <span class="num">15+</span>
+                        <span class="txt">Years of Excellence</span>
+                    </div>
+                </div>
+                <div class="about-text" data-aos="fade-left">
+                    <span class="section-subtitle">Since 2011</span>
+                    <h2 class="section-title">Our <span>Legacy</span></h2>
+                    <p>At Hubdar Watch Collection, we believe a timepiece is more than just a way to tell time—it's a
+                        statement of character, a legacy to be passed down, and a masterpiece of engineering.</p>
+                    <p>Founded with a passion for horological excellence, we have spent over a decade curating the
+                        world's most sophisticated and reliable watches. Our mission is to combine timeless elegance
+                        with modern precision, ensuring that every second you spend is a second spent in style.</p>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <h4>10k+</h4>
+                            <p>Happy Clients</p>
+                        </div>
+                        <div class="stat-item">
+                            <h4>500+</h4>
+                            <p>Watch Models</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Collection Section -->
+    <section id="collection" class="collection">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Exclusive Collection</h2>
+                <div class="divider"></div>
+                <p class="section-subtitle">Premium watches for the modern gentleman and sophisticated lady.</p>
+            </div>
+
+            <div class="product-grid">
+                <!-- Product 1 -->
+                <div class="product-card" data-aos="fade-up">
+                    <div class="product-img">
+                        <img src="photos/watch1.jpeg" alt="Watch 1" loading="lazy" decoding="async">
+                        <div class="product-overlay">
+                            <button class="add-to-cart" onclick="orderNow('Watch 1', '3500')">Order Now</button>
+                        </div>
+                        <span class="badge">Offer</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Luxe Executive</h3>
+                        <div class="price">
+                            <span class="old-price">Rs. 4500</span>
+                            <span class="new-price">Rs. 3500</span>
+                        </div>
+                        <button class="buy-now-btn" onclick="orderNow('Watch 1', '3500')">Buy Now</button>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="product-img">
+                        <img src="photos/watch2.jpeg" alt="Watch 2" loading="lazy" decoding="async">
+                        <div class="product-overlay">
+                            <button class="add-to-cart" onclick="orderNow('Watch 2', '1500')">Order Now</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Classic Silver</h3>
+                        <div class="price">
+                            <span class="old-price">Rs. 2200</span>
+                            <span class="new-price">Rs. 1500</span>
+                        </div>
+                        <button class="buy-now-btn" onclick="orderNow('Watch 2', '1500')">Buy Now</button>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="product-img">
+                        <img src="photos/watch3.jpeg" alt="Watch 3" loading="lazy" decoding="async">
+                        <div class="product-overlay">
+                            <button class="add-to-cart" onclick="orderNow('Watch 3', '1500')">Order Now</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Royal Midnight</h3>
+                        <div class="price">
+                            <span class="old-price">Rs. 2000</span>
+                            <span class="new-price">Rs. 1500</span>
+                        </div>
+                        <button class="buy-now-btn" onclick="orderNow('Watch 3', '1500')">Buy Now</button>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card" data-aos="fade-up">
+                    <div class="product-img">
+                        <img src="photos/watch4.jpeg" alt="Watch 4" loading="lazy" decoding="async">
+                        <div class="product-overlay">
+                            <button class="add-to-cart" onclick="orderNow('Watch 4', '2650')">Order Now</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Aerospace Chrono</h3>
+                        <div class="price">
+                            <span class="old-price">Rs. 3500</span>
+                            <span class="new-price">Rs. 2650</span>
+                        </div>
+                        <button class="buy-now-btn" onclick="orderNow('Watch 4', '2650')">Buy Now</button>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="product-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="product-img">
+                        <img src="photos/watch5.jpeg" alt="Watch 5" loading="lazy" decoding="async">
+                        <div class="product-overlay">
+                            <button class="add-to-cart" onclick="orderNow('Watch 5', '4750')">Order Now</button>
+                        </div>
+                        <span class="badge">Hot</span>
+                    </div>
+                    <div class="product-info">
+                        <h3>Prestige Gold</h3>
+                        <div class="price">
+                            <span class="old-price">Rs. 6000</span>
+                            <span class="new-price">Rs. 4750</span>
+                        </div>
+                        <button class="buy-now-btn" onclick="orderNow('Watch 5', '4750')">Buy Now</button>
+                    </div>
+                </div>
+
+                <!-- Product 7 (Replacing potentially skipped 6) -->
+                <div class="product-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="product-img">
+                        <img src="photos/watch7.jpeg" alt="Watch 7" loading="lazy" decoding="async">
+                        <div class="product-overlay">
+                            <button class="add-to-cart" onclick="orderNow('Watch 7', '850')">Order Now</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Minimalist Aura</h3>
+                        <div class="price">
+                            <span class="old-price">Rs. 1250</span>
+                            <span class="new-price">Rs. 850</span>
+                        </div>
+                        <button class="buy-now-btn" onclick="orderNow('Watch 7', '850')">Buy Now</button>
+                    </div>
+                </div>
+
+                <!-- Product 9 -->
+                <div class="product-card" data-aos="fade-up">
+                    <div class="product-img">
+                        <img src="photos/watch9.jpeg" alt="Watch 9" loading="lazy" decoding="async">
+                        <div class="product-overlay">
+                            <button class="add-to-cart" onclick="orderNow('Watch 9', '1800')">Order Now</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Titanium Sport</h3>
+                        <div class="price">
+                            <span class="old-price">Rs. 2300</span>
+                            <span class="new-price">Rs. 1800</span>
+                        </div>
+                        <button class="buy-now-btn" onclick="orderNow('Watch 9', '1800')">Buy Now</button>
+                    </div>
+                </div>
+
+                <!-- Product 10 -->
+                <div class="product-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="product-img">
+                        <img src="photos/watch10.jpeg" alt="Watch 10" loading="lazy" decoding="async">
+                        <div class="product-overlay">
+                            <button class="add-to-cart" onclick="orderNow('Watch 10', '1500')">Order Now</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Sapphire Essence</h3>
+                        <div class="price">
+                            <span class="old-price">Rs. 1950</span>
+                            <span class="new-price">Rs. 1500</span>
+                        </div>
+                        <button class="buy-now-btn" onclick="orderNow('Watch 10', '1500')">Buy Now</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <span class="logo-text">HUBDAR</span>
+                        <span class="logo-sub">WATCH</span>
+                    </div>
+                    <p>Expertly crafted timepieces that define your personality. Luxury meets precision at Hubdar Watch
+                        Collections.
+                    </p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#collection">Collection</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact Us</h4>
+                    <p><i class="fas fa-envelope"></i> [EMAIL_ADDRESS]</p>
+                    <p><i class="fas fa-phone"></i> +1122334455</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Hubdar Watch Collection. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Order Interaction Modal -->
+    <div id="order-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+
+            <!-- Step 1: Success View -->
+            <div id="success-view" class="modal-step active">
+                <div class="modal-body">
+                    <i class="fas fa-check-circle success-icon"></i>
+                    <h2>Item Added to Cart!</h2>
+                    <p id="order-details"></p>
+                    <div class="modal-actions">
+                        <button class="btn btn-secondary close-modal-btn">Continue Shopping</button>
+                        <button class="btn btn-primary" id="go-to-checkout">Proceed to Checkout</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Step 2: Checkout Form View -->
+            <div id="checkout-view" class="modal-step">
+                <div class="modal-body">
+                    <h2>Your Order Summary</h2>
+                    <div id="cart-summary-list" class="cart-summary">
+                        <!-- Items will be injected here -->
+                    </div>
+                    <div class="cart-total">
+                        <span>Total Amount:</span>
+                        <span id="cart-total-price">Rs. 0</span>
+                    </div>
+                    <hr class="form-divider">
+                    <h3>Shipping Details</h3>
+                    <form id="checkout-form">
+                        <div class="form-group">
+                            <input type="text" id="full-name" placeholder="Full Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Email Address" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="address" placeholder="Shipping Address" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="phone" placeholder="Phone Number" required>
+                        </div>
+                        <div class="payment-methods">
+                            <p>Payment Method:</p>
+                            <div class="payment-options">
+                                <label class="payment-option">
+                                    <input type="radio" name="payment" value="cod" checked>
+                                    <span>Cash on Delivery</span>
+                                </label>
+                                <label class="payment-option">
+                                    <input type="radio" name="payment" value="online">
+                                    <span>Online Payment</span>
+                                </label>
+                            </div>
+                        </div>
+                        <div class="modal-actions">
+                            <button type="button" class="btn btn-secondary" id="back-to-success">Back</button>
+                            <button type="submit" class="btn btn-primary">Place Order</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Step 3: Final Confirmation -->
+            <div id="final-view" class="modal-step">
+                <div class="modal-body">
+                    <i class="fas fa-heart success-icon"></i>
+                    <h2>Order Placed!</h2>
+                    <p>Your order has been received successfully.</p>
+                    <p class="final-msg">We will contact you soon. Thank you!</p>
+                    <div class="modal-actions">
+                        <button class="btn btn-primary close-modal-btn">Continue Shopping</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- AOS Script -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
